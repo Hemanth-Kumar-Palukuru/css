@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+        }
+        .parent{
+            height: 100%;
+            width: 100%;
+            display: grid;
+            grid-template-rows: repeat(2,347px);
+            grid-template-areas: 
+            'img1 img2 img3'
+            'img4 img5 img5';
+        }
+        .parent>img{
+            height: 100%;
+            width: 100%;
+        }
+        .img1{
+            grid-area: img1;
+        }
+        .img2{
+            grid-area: img2;
+        }
+        .img3{
+            grid-area: img3;
+        }
+        .img4{
+            grid-area: img4;
+        }
+        .img5{
+            grid-area: img5;
+        }
+        .img6{
+            grid-area: img6;
+        }
+        @media screen and (min-width:320px) and (max-width:426px){
+            .parent{
+            height: 100%;
+            width: 100%;
+            display: grid;
+            grid-template-rows: repeat(2,347px);
+            grid-template-areas: 
+            'img1'
+            'img2'
+            'img3'
+            'img4 '
+            'img5';
+        }
+        .parent>img{
+            height: 100%;
+            width: 100%;
+        }
+        .img1{
+            grid-area: img1;
+        }
+        .img2{
+            grid-area: img2;
+        }
+        .img3{
+            grid-area: img3;
+        }
+        .img4{
+            grid-area: img4;
+        }
+        .img5{
+            grid-area: img5;
+        }
+        .img6{
+            grid-area: img6;
+        }
+        }
+        @media screen and (min-width:426px) and (max-width:769px){
+             .parent{
+            height: 100%;
+            width: 100%;
+            display: grid;
+            grid-template-rows: repeat(2,347px);
+            grid-template-areas: 
+            'img1 img2'
+            'img3 img3 '
+            'img4 img5';
+        }
+        .parent>img{
+            height: 100%;
+            width: 100%;
+        }
+        .img1{
+            grid-area: img1;
+        }
+        .img2{
+            grid-area: img2;
+        }
+        .img3{
+            grid-area: img3;
+        }
+        .img4{
+            grid-area: img4;
+        }
+        .img5{
+            grid-area: img5;
+        }
+        .img6{
+            grid-area: img6;
+        }
+        }
+        @media screen and (min-width:769px) and (max-width:1024px){
+             .parent{
+            height: 100%;
+            width: 100%;
+            display: grid;
+            grid-template-rows: repeat(2,347px);
+            grid-template-areas: 
+            'img1 img2'
+            'img3 img3 '
+            'img4 img5';
+        }
+        .parent>img{
+            height: 100%;
+            width: 100%;
+        }
+        .img1{
+            grid-area: img1;
+        }
+        .img2{
+            grid-area: img2;
+        }
+        .img3{
+            grid-area: img3;
+        }
+        .img4{
+            grid-area: img4;
+        }
+        .img5{
+            grid-area: img5;
+        }
+        .img6{
+            grid-area: img6;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <img src="https://www.holidify.com/images/bgImages/HYDERABAD.jpg" alt="" class="img1">
+        <img src="https://images.nativeplanet.com/img/2015/01/08-1420714688-bidar1.jpg" alt="" class="img2">
+        <img src="https://dynamic.tourtravelworld.com/blog_images/must-visit-tourist-places-near-hyderabad-within-500-km-20240817052556.jpg" alt="" class="img3">
+        <img src="https://s7ap1.scene7.com/is/image/incredibleindia/falaknuma-palace-hyderabad-telangana-2-attr-hero?qlt=82&ts=1742191813614" alt="" class="img4">
+        <img src="https://www.fabhotels.com/blog/wp-content/uploads/2023/01/Wonderla-1-min-min.jpg" alt="" class="img5">
+    </div>
+</body>
+</html>
